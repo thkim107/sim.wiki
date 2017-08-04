@@ -3,8 +3,9 @@
 2. git 설치 (Win: git bash terminal 설치필요.  OSX/Linux: terminal에서 `sudo apt install git`)
 3. terminal에서 로컬드라이브 폴더를 하나 생성후 이동. (ex: `mkdir myProject`)
 4. 이미지 복제 (이주소는 항상 해당 웹repository 메인페이지에 녹색버튼누르면 나옴)
+
    `git clone https://github.com/thkim107/sim.git`
-5. git 디렉토리 선언 및 로그인(업로드전에 필요):
+5. git 디렉토리 선언: (해당 폴더로 이동후,)
    `git init`
 
 
